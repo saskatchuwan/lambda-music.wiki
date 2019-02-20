@@ -103,4 +103,8 @@ Follows
 | follower_id        | integer         | not null, indexed, foreign key |
 | created_at         | datetime        | not null                       |
 | updated_at         | datetime        | not null                       |
+
++ ```user_id``` references ```users```
++ ```follower_id``` references ```users```
+
 ************
