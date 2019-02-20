@@ -82,19 +82,19 @@ Playlists
 | id                 | integer         | not null, primary key          |
 | name               | string          | not null, indexed              |
 | track_id           | integer         | not null, indexed, foreign key |
-| user_id            | integer         | not null, indexed, foreign key |
+| owner_id           | integer         | not null, indexed, foreign key |
 | image_url          | string          | not null                       |
 | created_at         | datetime        | not null                       |
 | updated_at         | datetime        | not null                       |
 
-+ ```user_id``` references ```users```
++ ```owner_id``` references ```users```
 + ```track_id``` references ```tracks```
-+ index on ```name```, ```track_id``` and ```user_id```
++ index on ```name```, ```track_id``` and ```owner_id```
 + belongs_to ```track```
 + belongs_to ```user```
 
 
-Follows
+Friend Follows
 ---
 | column name        | data type       | details                        |
 |---                 |---              |---                             |
@@ -107,4 +107,16 @@ Follows
 + ```user_id``` references ```users```
 + ```follower_id``` references ```users```
 
-************
+
+Playlist Follows
+---
+| column name        | data type       | details                        |
+|---                 |---              |---                             |
+| id                 | integer         | not null, primary key          |
+| playlist_id        | integer         | not null, indexed, foreign key |
+| follower_id        | integer         | not null, indexed, foreign key |
+| created_at         | datetime        | not null                       |
+| updated_at         | datetime        | not null                       |
+
++ ```playlist_id``` references ```playlists```
++ ```follower_id``` references ```users```
