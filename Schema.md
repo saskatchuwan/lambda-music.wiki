@@ -6,10 +6,10 @@
 | column name        | data type       | details                    |
 |---                 |---              |---                         |
 | `id`                | integer         | not null, primary key      |
-| username           | string          | not null, indexed          |
-| email              | string          | not null, indexed, unique  |
-| password_digest    | string          | not null                   |
-| session_token      | string          | not null, indexed, unique  |
+| `username`           | string          | not null, indexed          |
+| `email`              | string          | not null, indexed, unique  |
+| `password_digest`    | string          | not null                   |
+| `session_token`      | string          | not null, indexed, unique  |
 
 + index on ``` username, unique: true ```
 + index on ``` session_token, unique: true ```
@@ -19,8 +19,8 @@
 ---
 | column name        | data type       | details                        |
 |---                 |---              |---                             |
-| id                 | integer         | not null, primary key          |
-| name               | string          | not null, indexed              |
+| `id `              | integer         | not null, primary key          |
+| `name`            | string          | not null, indexed              |
 
 + has_many ```albums```
 + has_many ```tracks```
@@ -30,10 +30,10 @@
 ---
 | column name        | data type       | details                        |
 |---                 |---              |---                             |
-| id                 | integer         | not null, primary key          |
-| title              | string          | not null, indexed              |
-| ord                | integer         | not null                       |
-| album_id           | integer         | not null, indexed, foreign key |
+| `id`                | integer         | not null, primary key          |
+| `title`             | string          | not null, indexed              |
+| `ord `               | integer         | not null                       |
+| `album_id `          | integer         | not null, indexed, foreign key |
 
 + ```album_id``` references ```albums```
 + index on ```album_id``` and ```title```
@@ -43,9 +43,9 @@
 ---
 | column name        | data type       | details                        |
 |---                 |---              |---                             |
-| id                 | integer         | not null, primary key          |
-| title              | string          | not null, indexed              |
-| artist_id          | integer         | not null, indexed, foreign key |
+| `id  `               | integer         | not null, primary key          |
+| `title  `            | string          | not null, indexed              |
+| `artist_id `         | integer         | not null, indexed, foreign key |
 
 + ```artist_id``` references ```artists```
 + index on ```artist_id``` and ```title```
@@ -57,10 +57,10 @@
 ---
 | column name        | data type       | details                        |
 |---                 |---              |---                             |
-| id                 | integer         | not null, primary key          |
-| name               | string          | not null, indexed              |
-| track_id           | integer         | not null, indexed, foreign key |
-| owner_id           | integer         | not null, indexed, foreign key |
+| `id`                 | integer         | not null, primary key          |
+| `name  `             | string          | not null, indexed              |
+| `track_id `          | integer         | not null, indexed, foreign key |
+| `owner_id `          | integer         | not null, indexed, foreign key |
 
 + ```owner_id``` references ```users```
 + ```track_id``` references ```tracks```
@@ -73,9 +73,9 @@
 ---
 | column name        | data type       | details                        |
 |---                 |---              |---                             |
-| id                 | integer         | not null, primary key          |
-| user_id            | integer         | not null, indexed, foreign key |
-| follower_id        | integer         | not null, indexed, foreign key |
+| `id `                | integer         | not null, primary key          |
+|` user_id  `          | integer         | not null, indexed, foreign key |
+| `follower_id  `      | integer         | not null, indexed, foreign key |
 
 + ```user_id``` references ```users```
 + ```follower_id``` references ```users```
@@ -85,9 +85,9 @@
 ---
 | column name        | data type       | details                        |
 |---                 |---              |---                             |
-| id                 | integer         | not null, primary key          |
-| playlist_id        | integer         | not null, indexed, foreign key |
-| follower_id        | integer         | not null, indexed, foreign key |
+| `id `                | integer         | not null, primary key          |
+| `playlist_id `       | integer         | not null, indexed, foreign key |
+| `follower_id `       | integer         | not null, indexed, foreign key |
 
 
 + ```playlist_id``` references ```playlists```
