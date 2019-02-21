@@ -101,3 +101,9 @@
 
 + ```playlist_id``` references ```playlists```
 + ```follower_id``` references ```users```
+
+---
+Questions
+---
++ unique playlist id?
++ index for user_id + playlist.name?
