@@ -20,3 +20,7 @@ This Spotify clone is a web application that allows users to discover music and 
 ### 5. Continuous play while navigating site
 ### 6. Following playlists/Friending users
 ### 7. Production README.md (1 day)
+
+### Bonus
++	Bonus: Radio (shuffle play)
++	Bonus: Explore Page
