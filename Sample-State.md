@@ -3,16 +3,10 @@
 {
   entities: {
     users: {
-      11: {
-        id: 11,
+      1: {
+        id: 1,
         username: "saskatchuwan",
         followerIds: [25]
-      },
-      25: {
-        id: 25,
-        username: "grandmahoopla",
-        followerIds: [],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     },
     artists: {
