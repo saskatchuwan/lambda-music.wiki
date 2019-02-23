@@ -86,6 +86,6 @@
     login: ["Incorrect username/password combination"],
     signUp: ["Username already taken"]
   },
-  session: { currentUserId: 11 }
+  session: { currentUserId: 1 }
 }
 ```
