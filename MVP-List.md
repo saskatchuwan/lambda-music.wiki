@@ -19,6 +19,10 @@ This Spotify clone is a web application that allows users to discover music and 
 + Users can create new playlists
 + Users can add/remove songs from playlists
 + New playlists should be automatically saved to user's library
++ Users can save/remove songs/albums/artists to their library
++ Adequate styling
++ Smooth, bug-free navigation
++ Adequate and appropriate seeds to demonstrate the feature
 
 ### 4. Continuous play while navigating site (03/03/2019-03/05/2019, 2.5 days)
 
@@ -26,14 +30,25 @@ This Spotify clone is a web application that allows users to discover music and 
 + Users can navigate while music plays continuously
 + Users are able to interact with music player (play/pause, volume adjustments, play previous song or next song)
 + Users can save current song to library
++ Adequate styling
++ Smooth, bug-free navigation
++ Adequate and appropriate seeds to demonstrate the feature
 + (Optional) Users can toggle shuffle/repeat mode
 
 ### 5. Search (03/06/2019, 1 day)
 + Users can search for songs, albums, artists, and/or playlists
 + Search results are displayed below search bar (with sections: Songs, Albums, Artists)
 + Users may click on results play or navigate to show page
++ Adequate styling
++ Smooth, bug-free navigation
++ Adequate and appropriate seeds to demonstrate the feature
 
 ### 6. Following playlists/Friending users (03/07/2019, 1 day)
++ Users can follow/unfollow playlists (not created by user)
++ Users can follow/unfollow other users
++ Adequate styling
++ Smooth, bug-free navigation
++ Adequate and appropriate seeds to demonstrate the feature
 
 ### 7. Production README.md (1 day)
 
