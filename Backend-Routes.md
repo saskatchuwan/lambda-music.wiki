@@ -45,10 +45,13 @@ Routes to fetch User's saved content (for use in `Library`):
 + `DELETE` `/api/playlists/:id` - remove/delete a playlist
 
 + `GET` `/api/playlists/:id/songs` - returns all songs for a playlist
-+ `POST` `/api/playlists/:id/songs/:song_id` - creates new song in a playlist
-+ `DELETE` `/api/playlists/:id/songs/:song_id` - removes a song from a playlist
 ---
 
+## `playlist_songs`
++ `POST` `/api/playlist_songs` - adds a new song to a playlist
++ `DELETE` `/api/playlists_songs/:playlist_songs_id` - removes a song from a playlist
+
+---
 ## `playlist_saves`
 + `POST` `/api/playlist_saves` - creates a new user-to-playlist following (user adds/saves a playlist to their library)
 + `DELETE` `/api/playlist_saves/:playlist_saves_id` - deletes a user-to-playlist following (user unsaves a playlist from their library)
