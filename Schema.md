@@ -1,4 +1,4 @@
-# Spotify Clone: Database Schema
+#Database Schema
 
 `users`
 ---
@@ -237,3 +237,4 @@ The following tables are joins tables.
 + belongs_to `follower`
 + index on `followee_id`
 + index on `follower_id`
+
