@@ -93,4 +93,4 @@ Described below will be the routes & components associated with the spotlight ro
     + `ArtistHeroHeader` (Background image, artist name, play button and save to library button)
     + `ArtistSectionContainer` (Artist's songs, Artist's albums, etc)
         + `ArtistSectionIndex`
-          + `AritistSectionIndexItem`
+          + `ArtistSectionIndexItem`
