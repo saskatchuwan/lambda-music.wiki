@@ -15,6 +15,11 @@ Routes to fetch User's saved content (for use in `Library`):
 + `GET` `/api/users/:user_id/saved_albums` - Returns all of User's saved albums
 + `GET` `/api/users/:user_id/saved_playlists` - Returns all of User's saved playlists
 
+## `session`
++ `POST` `/api/session` - log in
++ `DELETE` `/api/session` - log out
+
+
 ---
 
 ## `artists`
