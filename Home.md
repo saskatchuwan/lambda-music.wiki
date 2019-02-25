@@ -1,6 +1,6 @@
-# Spotify Clone Design Documents
-
 Welcome to the wiki page of my Spotify Clone!
+
+# Lambda (Spotify Clone) Design Documents
 
 [Live Demo (not yet available)](https://github.com/saskatchuwan/lambda-music/wiki)
 
