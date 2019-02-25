@@ -11,7 +11,7 @@ The following routes will be defined in `App`. Their corresponding components wi
 
 
 ### Splash Page & Frontend User Auth
-Described below will be the routes & components associated with spash & frontend user signup/login:
+Described below will be the routes & components associated with splash & frontend user signup/login:
 
 + `/`
   + `Splash`
@@ -93,4 +93,4 @@ Described below will be the routes & components associated with the spotlight ro
     + `ArtistHeroHeader` (Background image, artist name, play button and save to library button)
     + `ArtistSectionContainer` (Artist's songs, Artist's albums, etc)
         + `ArtistSectionIndex`
-          + `AritistSectionIndexItem
+          + `AritistSectionIndexItem`
