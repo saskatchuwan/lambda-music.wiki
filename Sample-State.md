@@ -106,17 +106,17 @@
       1: {
         id: 1,
         playlistId: 3,
-        songId: 27
+        userId: 27
       },
       2: {
         id: 2,
         playlistId: 32,
-        songId: 4
+        userId: 4
       }
       3: {
         id: 3,
         playlistId: 3,
-        songId: 22
+        userId: 22
       }
     },
     songSaves: {
