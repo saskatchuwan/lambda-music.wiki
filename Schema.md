@@ -7,14 +7,12 @@
 |---                 |---              |---                         |
 | `id`               | integer         | not null, primary key      |
 | `username`         | string          | not null, indexed, unique  |
-| `email`            | string          | not null, indexed, unique  |
 | `password_digest`  | string          | not null                   |
 | `session_token`    | string          | not null, indexed, unique  |
 
 #### Database Constraints / Details
 + index on ` username`, `unique: true `
 + index on ` session_token`, `unique: true `
-+ index on ` email`, `unique: true `
 
 #### Associations
 + has_many `owned_playlists`
