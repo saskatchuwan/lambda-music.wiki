@@ -18,15 +18,45 @@ Described below will be the routes & components associated with splash & fronten
 ---
 + `/login`
   + `SessionForm`
-  + Redirect to `/browse/featured` once logged in
+  + Redirect to `/library/playlists` once logged in
 + `/signup`
   + `SessionForm`
-  + Redirect to `/browse/featured` once signed up & logged in
+  + Redirect to `/library/playlists` once signed up & logged in
 
 
 ### Main Navigational Routes
 Described below will be the routes & components associated with the main navigational routes (as dictated by the NavLinks showcased in the `LeftSideNavBar` -  Home, Library, Search):
 
++ `/library/playlists` (navigated from `Library` nav link - should be default page once user logs in)
+  + `LibraryPlaylistContainer`
+    + `LibraryPlaylistIndex`
+      + `LibraryPlaylistIndexItem`
++ `/library/songs`
+  + `LibrarySongsContainer`
+    + `LibrarySongsIndex`
+      + `LibrarySongsIndexItem`
++ `/library/artists`
+  + `LibraryArtistsContainer`
+    + `LibraryArtistsIndex`
+      + `LibraryArtistsIndexItem`
++ `/library/albums`
+  + `LibraryAlbumsContainer`
+    + `LibraryAlbumsIndex`
+      + `LibraryAlbumsIndexItem`
+
+---
+
++ `/search` (navigated from `Search` nav link)
+  + `SearchPlacecard` (will render a welcome message or "no results found" message)
+  + `Searchbar` (**persistent component on all `/search` routes**)
++ `/search/results/:searchTerm`
+  + `SearchResultsContainer`
+    + `SearchResults`
+      + `SearchResultsCollectionSection` (Songs, Artists, Albums, etc)
+        + `SearchResultsItem`
+---
+
+(Bonus feature: `Browse` section that allows User to see artists, songs, playlists that they are not (necessarily) following)
 + `/browse/featured` (navigated from `Home` nav link - default)
   + `FeaturedContainer`
     + `Featured`
@@ -44,32 +74,6 @@ Described below will be the routes & components associated with the main navigat
     + `Genres`
       + `GenresCollectionSection` (Chill, Rock, Mood, Workout)
         + `GenresItem`
----
-+ `/search` (navigated from `Search` nav link)
-  + `SearchPlacecard` (will render a welcome message or "no results found" message)
-  + `Searchbar` (**persistent component on all `/search` routes**)
-+ `/search/results/:searchTerm`
-  + `SearchResultsContainer`
-    + `SearchResults`
-      + `SearchResultsCollectionSection` (Songs, Artists, Albums, etc)
-        + `SearchResultsItem`
----
-+ `/library/playlists` (navigated from `Library` nav link)
-  + `LibraryPlaylistContainer`
-    + `LibraryPlaylistIndex`
-      + `LibraryPlaylistIndexItem`
-+ `/library/songs`
-  + `LibrarySongsContainer`
-    + `LibrarySongsIndex`
-      + `LibrarySongsIndexItem`
-+ `/library/artists`
-  + `LibraryArtistsContainer`
-    + `LibraryArtistsIndex`
-      + `LibraryArtistsIndexItem`
-+ `/library/albums`
-  + `LibraryAlbumsContainer`
-    + `LibraryAlbumsIndex`
-      + `LibraryAlbumsIndexItem`
 
 
 ### More specific, "spotlight" routes
