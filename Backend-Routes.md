@@ -6,7 +6,7 @@
 ## `users`
 User creation / information fetching:
 + `POST` `/api/users` - Sign Up / Creates new user
-+ `GET` `/api/users/:user_id` - Returns user information (username, email)
++ `GET` `/api/users/:user_id` - Returns user information (id, username)
 
 Routes to fetch User's saved content (for use in `Library`):
 
