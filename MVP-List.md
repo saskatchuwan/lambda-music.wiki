@@ -43,9 +43,8 @@ This Spotify clone is a web application that allows users to discover music and 
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
 
-### 6. Following playlists/Friending users (03/07/2019, 1 day)
+### 6. Following playlists (03/07/2019, 1 day)
 + Users can follow/unfollow playlists (not created by user)
-+ Users can follow/unfollow other users
 + Adequate styling
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
@@ -53,5 +52,6 @@ This Spotify clone is a web application that allows users to discover music and 
 ### 7. Production README.md (1 day)
 
 ### Bonus
-+	Bonus: Radio (shuffle play)
-+	Bonus: Explore Page
++ Bonus: Friending users 
++ Bonus: Radio (shuffle play)
++ Bonus: Explore Page
