@@ -80,7 +80,7 @@
 | `id`               | integer         | not null, primary key          |
 | `title`            | string          | not null, indexed              |
 | `artist_id`        | integer         | not null, indexed, foreign key |
-| `genre`            | integer         |                                |
+| `genre`            | string          |                                |
 
 #### Database Constraints / Details
 + `artist_id` references `artists`
@@ -228,6 +228,8 @@ The following tables are joins tables.
 | `follower_id`      | integer         | not null, indexed, foreign key |
 
 #### Database Constraints / Details
++ index on `followee_id`
++ index on `follower_id`
 + `followee_id` references `users`
 + `follower_id` references `users`
 
@@ -235,6 +237,4 @@ The following tables are joins tables.
 + Joins table: a user can have many followers and a user can follow many followees
 + belongs_to `followee`
 + belongs_to `follower`
-+ index on `followee_id`
-+ index on `follower_id`
 
