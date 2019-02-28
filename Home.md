@@ -2,7 +2,7 @@ Welcome to the wiki page of my Spotify Clone!
 
 # Lambda (Spotify Clone) Design Documents
 
-[Live Demo (not yet available)](https://github.com/saskatchuwan/lambda-music/wiki)
+[Live Demo](https://lambda-music.herokuapp.com)
 
 * [MVP List](https://github.com/saskatchuwan/fullstack-project/wiki/MVP-List)
 * [Database Schema](https://github.com/saskatchuwan/fullstack-project/wiki/Schema)
