@@ -25,22 +25,21 @@ Routes to fetch User's saved content (for use in `Library`):
 ## `artists`
 + `GET` `/api/artists` - returns relevant artists (filtered by data/params)
 + `GET` `/api/artists/:id` - returns an artist
-
++ `GET` `/api/artists/:artist_id/songs` - returns all songs for an artist
++ `GET` `/api/artists/:artist_id/albums` - returns all albums for an artist
 ---
 
 ## `songs`
 + `GET` `/api/songs` - returns all relevant songs (filtered by data/params)
 + `GET` `/api/songs/:id` - returns a song
-
-+ `GET` `/api/albums/:album_id/songs` - returns all songs for an album
-+ `GET` `/api/artists/:artist_id/songs` - returns all songs for an artist
 ---
 
 ## `albums`
 + `GET` `/api/albums` - returns all relevant albums (filtered by data/params)
 + `GET` `/api/albums/:id` - returns an album
 
-+ `GET` `/api/artists/:artist_id/albums` - returns all albums for an artist
++ `GET` `/api/albums/:album_id/songs` - returns all songs for an album
+
 ---
 
 ## `playlists`
