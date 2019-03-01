@@ -54,25 +54,25 @@ Routes to fetch User's saved content (for use in `Library`):
 
 ## `playlist_songs`
 + `POST` `/api/playlist_songs` - adds a new song to a playlist
-+ `DELETE` `/api/playlists_songs/:playlist_songs_id` - removes a song from a playlist
++ `DELETE` `/api/playlists_songs/:id` - removes a song from a playlist
 
 ---
 ## `playlist_saves`
 + `POST` `/api/playlist_saves` - creates a new user-to-playlist following (user adds/saves a playlist to their library)
-+ `DELETE` `/api/playlist_saves/:playlist_saves_id` - deletes a user-to-playlist following (user unsaves a playlist from their library)
++ `DELETE` `/api/playlist_saves/:id` - deletes a user-to-playlist following (user unsaves a playlist from their library)
 ---
 
 ## `song_saves`
 + `POST` `/api/song_saves` - creates a new user-to-song following (user adds/saves a song to their library)
-+ `DELETE` `/api/song_saves/:song_saves_id` - deletes a user-to-song following (user unsaves a song from their library)
++ `DELETE` `/api/song_saves/:id` - deletes a user-to-song following (user unsaves a song from their library)
 ---
 
 ## `artist_saves`
 + `POST` `/api/artist_saves` - creates a new user-to-artist following (user adds/saves an artist to their library)
-+ `DELETE` `/api/artist_saves/:artist_saves_id` - deletes a user-to-artist following (user unsaves a artist from their library)
++ `DELETE` `/api/artist_saves/:id` - deletes a user-to-artist following (user unsaves a artist from their library)
 ---
 
 ## `album_saves`
 + `POST` `/api/album_saves` - creates a new user-to-album following (user adds/saves an album to their library)
-+ `DELETE` `/api/album_saves/:album_saves_id` - deletes a user-to-album following (user unsaves a album from their library)
++ `DELETE` `/api/album_saves/:id` - deletes a user-to-album following (user unsaves a album from their library)
 ---
