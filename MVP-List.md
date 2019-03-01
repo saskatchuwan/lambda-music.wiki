@@ -15,7 +15,7 @@ This Spotify clone is a web application that allows users to discover music and 
 
 ### 2. Hosting on Heroku (02/28/2019, 0.5 day)
 
-### 3. User Library + Playlist CRUD (03/01/2019-03/03/2019, 2.5 days)
+### 3. User Library + Playlist CRUD (02/28/2019-03/02/2019, 2.5 days)
 + Users can create new playlists
 + Users can add/remove songs from playlists
 + New playlists should be automatically saved to user's library
@@ -24,7 +24,7 @@ This Spotify clone is a web application that allows users to discover music and 
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
 
-### 4. Continuous play while navigating site (03/03/2019-03/05/2019, 2.5 days)
+### 4. Continuous play while navigating site (03/02/2019-03/04/2019, 2.5 days)
 
 + Users can click "Play" buttons shown on hover for songs/albums/playlist to play music in the music player
 + Users can navigate while music plays continuously
@@ -35,7 +35,7 @@ This Spotify clone is a web application that allows users to discover music and 
 + Adequate and appropriate seeds to demonstrate the feature
 + (Optional) Users can toggle shuffle/repeat mode
 
-### 5. Search (03/06/2019, 1 day)
+### 5. Search (03/05/2019, 1 day)
 + Users can search for songs, albums, artists, and/or playlists
 + Search results are displayed below search bar (with sections: Songs, Albums, Artists)
 + Users may click on results play or navigate to show page
@@ -43,7 +43,7 @@ This Spotify clone is a web application that allows users to discover music and 
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
 
-### 6. Following playlists (03/07/2019, 1 day)
+### 6. Following playlists (03/06/2019, 1 day)
 + Users can follow/unfollow playlists (not created by user)
 + Adequate styling
 + Smooth, bug-free navigation
