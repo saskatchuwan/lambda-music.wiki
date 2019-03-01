@@ -49,7 +49,7 @@ Routes to fetch User's saved content (for use in `Library`):
 + `PATCH` `/api/playlists/:id` - edit a playlist
 + `DELETE` `/api/playlists/:id` - remove/delete a playlist
 
-+ `GET` `/api/playlists/:id/songs` - returns all songs for a playlist
++ `GET` `/api/playlists/:playlist_id/songs` - returns all songs for a playlist
 ---
 
 ## `playlist_songs`
