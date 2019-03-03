@@ -24,6 +24,8 @@
 + has_many `saved_songs` through `song_saves` (source: `song`)
 + has_many `saved_artists` through `artist_saves` (source: `artist`)
 + has_many `saved_albums` through `album_saves` (source: `album`)
++ has_many `owned_playlist_songs` through `owned_playlists` (source: `playlist_songs`)
+
 
 + has_many `followees`
 + has_many `followers`
