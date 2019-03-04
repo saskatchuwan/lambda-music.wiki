@@ -15,11 +15,10 @@ This Spotify clone is a web application that allows users to discover music and 
 
 ### 2. Hosting on Heroku (02/28/2019, 0.5 day)
 
-### 3. User Library + Playlist CRUD (02/28/2019-03/02/2019, 2.5 days)
+### 3. Playlist CRUD (02/28/2019-03/02/2019, 2.5 days)
 + Users can create new playlists
 + Users can add/remove songs from playlists
 + New playlists should be automatically saved to user's library
-+ Users can save/remove songs/albums/artists to their library
 + Adequate styling
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
@@ -43,8 +42,9 @@ This Spotify clone is a web application that allows users to discover music and 
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
 
-### 6. Following playlists (03/06/2019, 1 day)
-+ Users can follow/unfollow playlists (not created by user)
+### 6. User Library (Following playlists/songs/albums/artists) (03/06/2019, 1 day)
++ Users can save/unsave playlists to library (not created by user)
++ Users can save/remove songs/albums/artists to their library
 + Adequate styling
 + Smooth, bug-free navigation
 + Adequate and appropriate seeds to demonstrate the feature
